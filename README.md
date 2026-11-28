@@ -37,7 +37,7 @@ Keep it **public** — the video links have to be readable by YouTube and Meta.
 1. On the repo page, tap the **Settings** tab at the top (next to **Insights**).
 2. In the left sidebar, under **Code, planning, and automation**, tap **Pages**.
 3. Under **Build and deployment**, find **Source** and choose **Deploy from a branch**.
-4. Two boxes appear. Set **Branch** to **main** and the folder box beside it to **/ui**.
+4. Two boxes appear. Set **Branch** to **main** and the folder box beside it to **/docs**.
 5. Tap **Save**.
 
 That is all — there is no workflow to run. About a minute later the page is live at:
@@ -138,7 +138,7 @@ content/library/            auto-made 6-second clips recycled on quiet days
 content/queue.json          every candidate: pending → approved → posted
 content/metrics.csv         raw results, one row per platform per post
 content/report.json         what is working right now
-ui/index.html               the approval page
+docs/index.html              the approval page
 engine/                     build (video creator), post, metrics, check
 ```
 
