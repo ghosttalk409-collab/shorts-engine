@@ -1444,7 +1444,7 @@
     {
       "id": "ghosttalk-20261215-1",
       "brand": "ghosttalk",
-      "status": "pending",
+      "status": "expired",
       "createdAt": "2026-12-15T15:33:05.032Z",
       "day": "2026-12-15",
       "template": "handwritten",
@@ -1474,7 +1474,7 @@
     {
       "id": "ghosttalk-20261215-2",
       "brand": "ghosttalk",
-      "status": "pending",
+      "status": "expired",
       "createdAt": "2026-12-15T15:33:08.126Z",
       "day": "2026-12-15",
       "template": "handwritten",
@@ -1504,7 +1504,7 @@
     {
       "id": "ghosttalk-20261215-3",
       "brand": "ghosttalk",
-      "status": "pending",
+      "status": "expired",
       "createdAt": "2026-12-15T15:33:11.048Z",
       "day": "2026-12-15",
       "template": "handwritten",
@@ -1887,6 +1887,96 @@
       ],
       "file": "content/renders/ghosttalk-20261219-3.mp4",
       "videoUrl": "https://github.com/ghosttalk409-collab/shorts-engine/releases/download/renders-20261219/ghosttalk-20261219-3.mp4",
+      "sources": [],
+      "results": {},
+      "attempts": 0
+    },
+    {
+      "id": "ghosttalk-20261220-1",
+      "brand": "ghosttalk",
+      "status": "pending",
+      "createdAt": "2026-12-19T23:56:57.128Z",
+      "day": "2026-12-20",
+      "template": "handwritten",
+      "hook": "Did you know your chat app can read every message?",
+      "body": [
+        "Not even the server can read this one.",
+        "The lock icon is the whole point.",
+        "No history kept on the server, by design.",
+        "Ten seconds, no jargon.",
+        "This is the part nobody shows you.",
+        "Here is the whole thing."
+      ],
+      "caption": "Did you know your chat app can read every message? Ghost Talk — Encrypted chat. Lock icon, group calls. Link in bio. Try it once and tell me what you think.",
+      "hashtags": [
+        "#privacy",
+        "#encrypted",
+        "#messenger",
+        "#india",
+        "#dataprivacy"
+      ],
+      "file": "content/renders/ghosttalk-20261220-1.mp4",
+      "videoUrl": "https://github.com/ghosttalk409-collab/shorts-engine/releases/download/renders-20261220/ghosttalk-20261220-1.mp4",
+      "sources": [],
+      "results": {},
+      "attempts": 0
+    },
+    {
+      "id": "ghosttalk-20261220-2",
+      "brand": "ghosttalk",
+      "status": "pending",
+      "createdAt": "2026-12-19T23:57:00.016Z",
+      "day": "2026-12-20",
+      "template": "handwritten",
+      "hook": "If you run a POSH committee, read this first.",
+      "body": [
+        "Not even the server can read this one.",
+        "The lock icon is the whole point.",
+        "No history kept on the server, by design.",
+        "Ten seconds, no jargon.",
+        "This is the part nobody shows you.",
+        "Here is the whole thing."
+      ],
+      "caption": "If you run a POSH committee, read this first. Ghost Talk — Encrypted chat. Lock icon, group calls. Link in bio. Try it once and tell me what you think.",
+      "hashtags": [
+        "#privacy",
+        "#encrypted",
+        "#messenger",
+        "#india",
+        "#dataprivacy"
+      ],
+      "file": "content/renders/ghosttalk-20261220-2.mp4",
+      "videoUrl": "https://github.com/ghosttalk409-collab/shorts-engine/releases/download/renders-20261220/ghosttalk-20261220-2.mp4",
+      "sources": [],
+      "results": {},
+      "attempts": 0
+    },
+    {
+      "id": "ghosttalk-20261220-3",
+      "brand": "ghosttalk",
+      "status": "pending",
+      "createdAt": "2026-12-19T23:57:02.987Z",
+      "day": "2026-12-20",
+      "template": "handwritten",
+      "hook": "Did you know your chat app can read every message?",
+      "body": [
+        "Not even the server can read this one.",
+        "The lock icon is the whole point.",
+        "No history kept on the server, by design.",
+        "Ten seconds, no jargon.",
+        "This is the part nobody shows you.",
+        "Here is the whole thing."
+      ],
+      "caption": "Did you know your chat app can read every message? Ghost Talk — Encrypted chat. Lock icon, group calls. Link in bio. Link in bio.",
+      "hashtags": [
+        "#privacy",
+        "#encrypted",
+        "#messenger",
+        "#india",
+        "#dataprivacy"
+      ],
+      "file": "content/renders/ghosttalk-20261220-3.mp4",
+      "videoUrl": "https://github.com/ghosttalk409-collab/shorts-engine/releases/download/renders-20261220/ghosttalk-20261220-3.mp4",
       "sources": [],
       "results": {},
       "attempts": 0
