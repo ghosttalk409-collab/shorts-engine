@@ -2434,7 +2434,7 @@
     {
       "id": "ghosttalk-20261226-1",
       "brand": "ghosttalk",
-      "status": "pending",
+      "status": "expired",
       "createdAt": "2026-12-26T01:27:25.432Z",
       "day": "2026-12-26",
       "template": "handwritten",
@@ -2464,7 +2464,7 @@
     {
       "id": "ghosttalk-20261226-2",
       "brand": "ghosttalk",
-      "status": "pending",
+      "status": "expired",
       "createdAt": "2026-12-26T01:27:28.123Z",
       "day": "2026-12-26",
       "template": "handwritten",
@@ -2494,7 +2494,7 @@
     {
       "id": "ghosttalk-20261226-3",
       "brand": "ghosttalk",
-      "status": "pending",
+      "status": "expired",
       "createdAt": "2026-12-26T01:27:30.966Z",
       "day": "2026-12-26",
       "template": "handwritten",
@@ -2787,6 +2787,96 @@
       ],
       "file": "content/renders/ghosttalk-20261229-3.mp4",
       "videoUrl": "https://github.com/ghosttalk409-collab/shorts-engine/releases/download/renders-20261229/ghosttalk-20261229-3.mp4",
+      "sources": [],
+      "results": {},
+      "attempts": 0
+    },
+    {
+      "id": "ghosttalk-20261230-1",
+      "brand": "ghosttalk",
+      "status": "pending",
+      "createdAt": "2026-12-30T02:00:48.748Z",
+      "day": "2026-12-30",
+      "template": "handwritten",
+      "hook": "Your messages are not as private as you think.",
+      "body": [
+        "Not even the server can read this one.",
+        "The lock icon is the whole point.",
+        "No history kept on the server, by design.",
+        "Ten seconds, no jargon.",
+        "This is the part nobody shows you.",
+        "Here is the whole thing."
+      ],
+      "caption": "Your messages are not as private as you think. Ghost Talk — Encrypted chat. Lock icon, group calls. Link in bio. Try it once and tell me what you think.",
+      "hashtags": [
+        "#privacy",
+        "#encrypted",
+        "#messenger",
+        "#india",
+        "#dataprivacy"
+      ],
+      "file": "content/renders/ghosttalk-20261230-1.mp4",
+      "videoUrl": "https://github.com/ghosttalk409-collab/shorts-engine/releases/download/renders-20261230/ghosttalk-20261230-1.mp4",
+      "sources": [],
+      "results": {},
+      "attempts": 0
+    },
+    {
+      "id": "ghosttalk-20261230-2",
+      "brand": "ghosttalk",
+      "status": "pending",
+      "createdAt": "2026-12-30T02:00:52.006Z",
+      "day": "2026-12-30",
+      "template": "handwritten",
+      "hook": "Your messages are not as private as you think.",
+      "body": [
+        "Not even the server can read this one.",
+        "The lock icon is the whole point.",
+        "No history kept on the server, by design.",
+        "Ten seconds, no jargon.",
+        "This is the part nobody shows you.",
+        "Here is the whole thing."
+      ],
+      "caption": "Your messages are not as private as you think. Ghost Talk — Encrypted chat. Lock icon, group calls. Link in bio. Follow for one privacy check a day.",
+      "hashtags": [
+        "#privacy",
+        "#encrypted",
+        "#messenger",
+        "#india",
+        "#dataprivacy"
+      ],
+      "file": "content/renders/ghosttalk-20261230-2.mp4",
+      "videoUrl": "https://github.com/ghosttalk409-collab/shorts-engine/releases/download/renders-20261230/ghosttalk-20261230-2.mp4",
+      "sources": [],
+      "results": {},
+      "attempts": 0
+    },
+    {
+      "id": "ghosttalk-20261230-3",
+      "brand": "ghosttalk",
+      "status": "pending",
+      "createdAt": "2026-12-30T02:00:55.382Z",
+      "day": "2026-12-30",
+      "template": "handwritten",
+      "hook": "Your messages are not as private as you think.",
+      "body": [
+        "Not even the server can read this one.",
+        "The lock icon is the whole point.",
+        "No history kept on the server, by design.",
+        "Ten seconds, no jargon.",
+        "This is the part nobody shows you.",
+        "Here is the whole thing."
+      ],
+      "caption": "Your messages are not as private as you think. Ghost Talk — Encrypted chat. Lock icon, group calls. Link in bio. Save this before you forget.",
+      "hashtags": [
+        "#privacy",
+        "#encrypted",
+        "#messenger",
+        "#india",
+        "#dataprivacy"
+      ],
+      "file": "content/renders/ghosttalk-20261230-3.mp4",
+      "videoUrl": "https://github.com/ghosttalk409-collab/shorts-engine/releases/download/renders-20261230/ghosttalk-20261230-3.mp4",
       "sources": [],
       "results": {},
       "attempts": 0
